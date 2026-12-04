@@ -1,0 +1,497 @@
+{
+  "dataset_source": "Dataset Sampel Anonim (Fallback Lokal)",
+  "split_counts": {
+    "total": 1200,
+    "train": 840,
+    "validation": 180,
+    "test": 180
+  },
+  "classes": [
+    "Aman",
+    "Risiko Sedang",
+    "Risiko Tinggi"
+  ],
+  "best_model": "Logistic Regression",
+  "validation_metrics": {
+    "Majority Baseline": {
+      "macro_f1": 0.2456,
+      "precision_macro": 0.1944,
+      "recall_macro": 0.3333,
+      "accuracy": 0.5833,
+      "confusion_matrix": [
+        [
+          105,
+          0,
+          0
+        ],
+        [
+          35,
+          0,
+          0
+        ],
+        [
+          40,
+          0,
+          0
+        ]
+      ],
+      "per_class": {
+        "Aman": {
+          "precision": 0.5833333333333334,
+          "recall": 1.0,
+          "f1-score": 0.7368421052631579,
+          "support": 105.0
+        },
+        "Risiko Sedang": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 35.0
+        },
+        "Risiko Tinggi": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 40.0
+        },
+        "accuracy": 0.5833333333333334,
+        "macro avg": {
+          "precision": 0.19444444444444445,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.24561403508771928,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 0.3402777777777778,
+          "recall": 0.5833333333333334,
+          "f1-score": 0.4298245614035088,
+          "support": 180.0
+        }
+      }
+    },
+    "Logistic Regression": {
+      "macro_f1": 0.8412,
+      "precision_macro": 0.8554,
+      "recall_macro": 0.8302,
+      "accuracy": 0.8833,
+      "confusion_matrix": [
+        [
+          101,
+          4,
+          0
+        ],
+        [
+          10,
+          22,
+          3
+        ],
+        [
+          0,
+          4,
+          36
+        ]
+      ],
+      "per_class": {
+        "Aman": {
+          "precision": 0.9099099099099099,
+          "recall": 0.9619047619047619,
+          "f1-score": 0.9351851851851852,
+          "support": 105.0
+        },
+        "Risiko Sedang": {
+          "precision": 0.7333333333333333,
+          "recall": 0.6285714285714286,
+          "f1-score": 0.676923076923077,
+          "support": 35.0
+        },
+        "Risiko Tinggi": {
+          "precision": 0.9230769230769231,
+          "recall": 0.9,
+          "f1-score": 0.9113924050632911,
+          "support": 40.0
+        },
+        "accuracy": 0.8833333333333333,
+        "macro avg": {
+          "precision": 0.8554400554400555,
+          "recall": 0.8301587301587302,
+          "f1-score": 0.8411668890571845,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 0.8785015785015785,
+          "recall": 0.8833333333333333,
+          "f1-score": 0.8796802685515765,
+          "support": 180.0
+        }
+      }
+    },
+    "Decision Tree": {
+      "macro_f1": 0.7621,
+      "precision_macro": 0.7591,
+      "recall_macro": 0.7722,
+      "accuracy": 0.8,
+      "confusion_matrix": [
+        [
+          88,
+          17,
+          0
+        ],
+        [
+          8,
+          22,
+          5
+        ],
+        [
+          0,
+          6,
+          34
+        ]
+      ],
+      "per_class": {
+        "Aman": {
+          "precision": 0.9166666666666666,
+          "recall": 0.8380952380952381,
+          "f1-score": 0.8756218905472637,
+          "support": 105.0
+        },
+        "Risiko Sedang": {
+          "precision": 0.4888888888888889,
+          "recall": 0.6285714285714286,
+          "f1-score": 0.55,
+          "support": 35.0
+        },
+        "Risiko Tinggi": {
+          "precision": 0.8717948717948718,
+          "recall": 0.85,
+          "f1-score": 0.8607594936708861,
+          "support": 40.0
+        },
+        "accuracy": 0.8,
+        "macro avg": {
+          "precision": 0.7591168091168091,
+          "recall": 0.7722222222222223,
+          "f1-score": 0.7621271280727165,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 0.8235161443494778,
+          "recall": 0.8,
+          "f1-score": 0.8090037680794341,
+          "support": 180.0
+        }
+      }
+    },
+    "Gradient Boosting": {
+      "macro_f1": 0.7852,
+      "precision_macro": 0.7809,
+      "recall_macro": 0.7901,
+      "accuracy": 0.8333,
+      "confusion_matrix": [
+        [
+          94,
+          11,
+          0
+        ],
+        [
+          8,
+          21,
+          6
+        ],
+        [
+          0,
+          5,
+          35
+        ]
+      ],
+      "per_class": {
+        "Aman": {
+          "precision": 0.9215686274509803,
+          "recall": 0.8952380952380953,
+          "f1-score": 0.9082125603864735,
+          "support": 105.0
+        },
+        "Risiko Sedang": {
+          "precision": 0.5675675675675675,
+          "recall": 0.6,
+          "f1-score": 0.5833333333333334,
+          "support": 35.0
+        },
+        "Risiko Tinggi": {
+          "precision": 0.8536585365853658,
+          "recall": 0.875,
+          "f1-score": 0.8641975308641975,
+          "support": 40.0
+        },
+        "accuracy": 0.8333333333333334,
+        "macro avg": {
+          "precision": 0.7809315772013045,
+          "recall": 0.790079365079365,
+          "f1-score": 0.7852478081946681,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 0.8376439567257358,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8352604818989682,
+          "support": 180.0
+        }
+      }
+    }
+  },
+  "test_metrics": {
+    "Majority Baseline": {
+      "macro_f1": 0.2456,
+      "precision_macro": 0.1944,
+      "recall_macro": 0.3333,
+      "accuracy": 0.5833,
+      "confusion_matrix": [
+        [
+          105,
+          0,
+          0
+        ],
+        [
+          36,
+          0,
+          0
+        ],
+        [
+          39,
+          0,
+          0
+        ]
+      ],
+      "per_class": {
+        "Aman": {
+          "precision": 0.5833333333333334,
+          "recall": 1.0,
+          "f1-score": 0.7368421052631579,
+          "support": 105.0
+        },
+        "Risiko Sedang": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 36.0
+        },
+        "Risiko Tinggi": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 39.0
+        },
+        "accuracy": 0.5833333333333334,
+        "macro avg": {
+          "precision": 0.19444444444444445,
+          "recall": 0.3333333333333333,
+          "f1-score": 0.24561403508771928,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 0.3402777777777778,
+          "recall": 0.5833333333333334,
+          "f1-score": 0.4298245614035088,
+          "support": 180.0
+        }
+      }
+    },
+    "Logistic Regression": {
+      "macro_f1": 0.8649,
+      "precision_macro": 0.8649,
+      "recall_macro": 0.8649,
+      "accuracy": 0.8889,
+      "confusion_matrix": [
+        [
+          97,
+          8,
+          0
+        ],
+        [
+          8,
+          26,
+          2
+        ],
+        [
+          0,
+          2,
+          37
+        ]
+      ],
+      "per_class": {
+        "Aman": {
+          "precision": 0.9238095238095239,
+          "recall": 0.9238095238095239,
+          "f1-score": 0.9238095238095239,
+          "support": 105.0
+        },
+        "Risiko Sedang": {
+          "precision": 0.7222222222222222,
+          "recall": 0.7222222222222222,
+          "f1-score": 0.7222222222222222,
+          "support": 36.0
+        },
+        "Risiko Tinggi": {
+          "precision": 0.9487179487179487,
+          "recall": 0.9487179487179487,
+          "f1-score": 0.9487179487179487,
+          "support": 39.0
+        },
+        "accuracy": 0.8888888888888888,
+        "macro avg": {
+          "precision": 0.8649165649165648,
+          "recall": 0.8649165649165648,
+          "f1-score": 0.8649165649165648,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8888888888888888,
+          "support": 180.0
+        }
+      }
+    },
+    "Decision Tree": {
+      "macro_f1": 0.8126,
+      "precision_macro": 0.8161,
+      "recall_macro": 0.8112,
+      "accuracy": 0.8444,
+      "confusion_matrix": [
+        [
+          94,
+          11,
+          0
+        ],
+        [
+          10,
+          24,
+          2
+        ],
+        [
+          0,
+          5,
+          34
+        ]
+      ],
+      "per_class": {
+        "Aman": {
+          "precision": 0.9038461538461539,
+          "recall": 0.8952380952380953,
+          "f1-score": 0.8995215311004785,
+          "support": 105.0
+        },
+        "Risiko Sedang": {
+          "precision": 0.6,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.631578947368421,
+          "support": 36.0
+        },
+        "Risiko Tinggi": {
+          "precision": 0.9444444444444444,
+          "recall": 0.8717948717948718,
+          "f1-score": 0.9066666666666666,
+          "support": 39.0
+        },
+        "accuracy": 0.8444444444444444,
+        "macro avg": {
+          "precision": 0.8160968660968662,
+          "recall": 0.8112332112332113,
+          "f1-score": 0.8125890483785221,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 0.8518732193732195,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.8474811270600744,
+          "support": 180.0
+        }
+      }
+    },
+    "Gradient Boosting": {
+      "macro_f1": 0.859,
+      "precision_macro": 0.8628,
+      "recall_macro": 0.8571,
+      "accuracy": 0.8833,
+      "confusion_matrix": [
+        [
+          97,
+          8,
+          0
+        ],
+        [
+          8,
+          27,
+          1
+        ],
+        [
+          0,
+          4,
+          35
+        ]
+      ],
+      "per_class": {
+        "Aman": {
+          "precision": 0.9238095238095239,
+          "recall": 0.9238095238095239,
+          "f1-score": 0.9238095238095239,
+          "support": 105.0
+        },
+        "Risiko Sedang": {
+          "precision": 0.6923076923076923,
+          "recall": 0.75,
+          "f1-score": 0.72,
+          "support": 36.0
+        },
+        "Risiko Tinggi": {
+          "precision": 0.9722222222222222,
+          "recall": 0.8974358974358975,
+          "f1-score": 0.9333333333333333,
+          "support": 39.0
+        },
+        "accuracy": 0.8833333333333333,
+        "macro avg": {
+          "precision": 0.8627798127798129,
+          "recall": 0.8570818070818071,
+          "f1-score": 0.8590476190476192,
+          "support": 180.0
+        },
+        "weighted avg": {
+          "precision": 0.8879985754985755,
+          "recall": 0.8833333333333333,
+          "f1-score": 0.8851111111111111,
+          "support": 180.0
+        }
+      }
+    }
+  },
+  "global_feature_contributions": [
+    {
+      "feature": "num__ips",
+      "importance_norm": 0.2699
+    },
+    {
+      "feature": "cat__status_ukt_Lunas",
+      "importance_norm": 0.1864
+    },
+    {
+      "feature": "cat__status_ukt_Menunggak",
+      "importance_norm": 0.1857
+    },
+    {
+      "feature": "num__kehadiran_lms",
+      "importance_norm": 0.1122
+    },
+    {
+      "feature": "num__burnout",
+      "importance_norm": 0.0944
+    },
+    {
+      "feature": "num__sks_lulus",
+      "importance_norm": 0.0876
+    },
+    {
+      "feature": "num__sks_diambil",
+      "importance_norm": 0.0638
+    }
+  ]
+}
